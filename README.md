@@ -3,6 +3,11 @@
 A REST API where customers book salon stylists.
 Built with Node.js, Express, PostgreSQL and Sequelize.
 
+## Live API
+
+https://salon-booking-api-wdzo.onrender.com
+
+The free server sleeps when unused, so the first request may take about a minute.
 ## Setup
 
 1. Run `npm install`
