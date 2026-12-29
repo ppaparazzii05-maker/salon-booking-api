@@ -42,10 +42,20 @@ sequelize.authenticate().then(() => {
   console.log("Database connected");
 });
 
-app.listen(7000, (error) => {
+// app.listen(7000, (error) => {
+//   if (error) {
+//     console.log(error.message);
+//     return;
+//   }
+//   console.log("Server is running on port 7000");
+// });
+
+const port = process.env.PORT || 7000;
+
+app.listen(port, (error) => {
   if (error) {
     console.log(error.message);
     return;
   }
-  console.log("Server is running on port 7000");
+  console.log("Server is running on port " + port);
 });
